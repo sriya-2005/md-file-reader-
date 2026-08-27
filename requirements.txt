@@ -1,0 +1,6 @@
+Flask>=3.0,<4
+transformers>=4.40,<5
+sentence-transformers>=4.0,<5
+torch>=2.2
+datasets>=2.18,<4
+waitress>=3.0,<4

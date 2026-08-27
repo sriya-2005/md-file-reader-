@@ -1,0 +1,2682 @@
+{
+  "summary": {
+    "overall": {
+      "bm25": {
+        "n": 44,
+        "recall@1": 0.6590909090909091,
+        "recall@3": 0.9545454545454546,
+        "recall@4": 1.0
+      },
+      "semantic": {
+        "n": 44,
+        "recall@1": 0.6590909090909091,
+        "recall@3": 0.8636363636363636,
+        "recall@4": 0.8863636363636364
+      },
+      "hybrid": {
+        "n": 44,
+        "recall@1": 0.6590909090909091,
+        "recall@3": 0.9545454545454546,
+        "recall@4": 1.0
+      },
+      "n": 44,
+      "retrieval_failures": 0
+    },
+    "by_category": {
+      "direct": {
+        "n": 8,
+        "unanswerable_category": false,
+        "bm25": {
+          "n": 8,
+          "recall@1": 0.875,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "semantic": {
+          "n": 8,
+          "recall@1": 0.75,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "hybrid": {
+          "n": 8,
+          "recall@1": 0.875,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        }
+      },
+      "indirect": {
+        "n": 5,
+        "unanswerable_category": false,
+        "bm25": {
+          "n": 5,
+          "recall@1": 0.6,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "semantic": {
+          "n": 5,
+          "recall@1": 0.4,
+          "recall@3": 0.8,
+          "recall@4": 0.8
+        },
+        "hybrid": {
+          "n": 5,
+          "recall@1": 0.6,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        }
+      },
+      "numerical": {
+        "n": 9,
+        "unanswerable_category": false,
+        "bm25": {
+          "n": 9,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "semantic": {
+          "n": 9,
+          "recall@1": 0.7777777777777778,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "hybrid": {
+          "n": 9,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        }
+      },
+      "partial": {
+        "n": 9,
+        "unanswerable_category": false,
+        "bm25": {
+          "n": 9,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 0.8888888888888888,
+          "recall@4": 1.0
+        },
+        "semantic": {
+          "n": 9,
+          "recall@1": 0.5555555555555556,
+          "recall@3": 0.5555555555555556,
+          "recall@4": 0.6666666666666666
+        },
+        "hybrid": {
+          "n": 9,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 0.8888888888888888,
+          "recall@4": 1.0
+        }
+      },
+      "rephrased": {
+        "n": 6,
+        "unanswerable_category": false,
+        "bm25": {
+          "n": 6,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 0.8333333333333334,
+          "recall@4": 1.0
+        },
+        "semantic": {
+          "n": 6,
+          "recall@1": 0.5,
+          "recall@3": 0.8333333333333334,
+          "recall@4": 0.8333333333333334
+        },
+        "hybrid": {
+          "n": 6,
+          "recall@1": 0.6666666666666666,
+          "recall@3": 0.8333333333333334,
+          "recall@4": 1.0
+        }
+      },
+      "synonym": {
+        "n": 7,
+        "unanswerable_category": false,
+        "bm25": {
+          "n": 7,
+          "recall@1": 0.42857142857142855,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "semantic": {
+          "n": 7,
+          "recall@1": 0.8571428571428571,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        },
+        "hybrid": {
+          "n": 7,
+          "recall@1": 0.42857142857142855,
+          "recall@3": 1.0,
+          "recall@4": 1.0
+        }
+      },
+      "unanswerable": {
+        "n": 13,
+        "unanswerable_category": true,
+        "checked": 13,
+        "correctly_abstained": 13
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "q01",
+      "question": "Who performs DataX configuration?",
+      "category": "direct",
+      "expected_chunk": "datax_config-0001",
+      "bm25_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0020",
+        "datax_config-0015",
+        "datax_config-0006",
+        "datax_config-0007"
+      ],
+      "semantic_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0004",
+        "datax_config-0020"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0004"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q02",
+      "question": "What are the three primary configuration types in DataX?",
+      "category": "direct",
+      "expected_chunk": "datax_config-0002",
+      "bm25_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0015",
+        "datax_config-0003",
+        "datax_config-0005",
+        "datax_config-0020",
+        "datax_config-0009",
+        "datax_config-0008",
+        "datax_config-0006",
+        "datax_config-0007",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0003",
+        "datax_config-0019",
+        "datax_config-0005",
+        "datax_config-0020"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0015",
+        "datax_config-0019"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q03",
+      "question": "What is the purpose of Data Connectors?",
+      "category": "direct",
+      "expected_chunk": "datax_config-0004",
+      "bm25_ranked": [
+        "datax_config-0004",
+        "datax_config-0019",
+        "datax_config-0013",
+        "datax_config-0003",
+        "datax_config-0002",
+        "datax_config-0022",
+        "datax_config-0020",
+        "datax_config-0008",
+        "datax_config-0010",
+        "datax_config-0009",
+        "datax_config-0015",
+        "datax_config-0007"
+      ],
+      "semantic_ranked": [
+        "datax_config-0004",
+        "datax_config-0002",
+        "datax_config-0022",
+        "datax_config-0003",
+        "datax_config-0019",
+        "datax_config-0001"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0004",
+        "datax_config-0019",
+        "datax_config-0013",
+        "datax_config-0001"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q04",
+      "question": "Who is the lighthouse keeper?",
+      "category": "direct",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 2,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q05",
+      "question": "Who is authorized to change DataX settings?",
+      "category": "synonym",
+      "expected_chunk": "datax_config-0001",
+      "bm25_ranked": [
+        "datax_config-0003",
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0019",
+        "datax_config-0022"
+      ],
+      "semantic_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0003",
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0019"
+      ],
+      "rank": {
+        "bm25": 3,
+        "semantic": 1,
+        "hybrid": 3
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q06",
+      "question": "What information does a Data Connector retain about external systems?",
+      "category": "synonym",
+      "expected_chunk": "datax_config-0004",
+      "bm25_ranked": [
+        "datax_config-0004",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0022",
+        "datax_config-0019",
+        "datax_config-0020",
+        "datax_config-0013",
+        "datax_config-0008",
+        "datax_config-0010",
+        "datax_config-0009",
+        "datax_config-0015",
+        "datax_config-0007"
+      ],
+      "semantic_ranked": [
+        "datax_config-0004",
+        "datax_config-0002",
+        "datax_config-0022",
+        "datax_config-0003",
+        "datax_config-0001",
+        "datax_config-0005"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0004",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0001"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q07",
+      "question": "What ignited the electrical fault in the lamp room?",
+      "category": "synonym",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 1,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q08",
+      "question": "Who is in charge of adjusting the DataX setup?",
+      "category": "synonym",
+      "expected_chunk": "datax_config-0001",
+      "bm25_ranked": [
+        "datax_config-0003",
+        "datax_config-0001",
+        "datax_config-0002"
+      ],
+      "semantic_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0003",
+        "datax_config-0001",
+        "datax_config-0002"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 1,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q09",
+      "question": "If someone wants to change how DataX is configured, whose job is that?",
+      "category": "rephrased",
+      "expected_chunk": "datax_config-0001",
+      "bm25_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0020",
+        "datax_config-0015",
+        "datax_config-0006",
+        "datax_config-0007"
+      ],
+      "semantic_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0004"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003",
+        "datax_config-0004"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q10",
+      "question": "Right after a connector is created, what has to happen before it can be reused in a format?",
+      "category": "rephrased",
+      "expected_chunk": "datax_config-0007",
+      "bm25_ranked": [
+        "datax_config-0007",
+        "datax_config-0002",
+        "datax_config-0022",
+        "datax_config-0021",
+        "datax_config-0003",
+        "datax_config-0008",
+        "datax_config-0017",
+        "datax_config-0020",
+        "datax_config-0010",
+        "datax_config-0009",
+        "datax_config-0013",
+        "datax_config-0015",
+        "datax_config-0004"
+      ],
+      "semantic_ranked": [
+        "datax_config-0007",
+        "datax_config-0004",
+        "datax_config-0022",
+        "datax_config-0015"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0007",
+        "datax_config-0002",
+        "datax_config-0022",
+        "datax_config-0021"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q11",
+      "question": "Instead of storing raw records, what does a Data Set actually contain?",
+      "category": "rephrased",
+      "expected_chunk": "datax_config-0019",
+      "bm25_ranked": [
+        "datax_config-0019",
+        "datax_config-0002",
+        "datax_config-0004",
+        "datax_config-0003",
+        "datax_config-0022",
+        "datax_config-0020",
+        "datax_config-0013"
+      ],
+      "semantic_ranked": [
+        "datax_config-0019",
+        "datax_config-0021",
+        "datax_config-0004",
+        "datax_config-0022"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0019",
+        "datax_config-0002",
+        "datax_config-0004",
+        "datax_config-0021"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q12",
+      "question": "Edwin almost lost the light before the boats got home safely -- what stopped the lamp from working in the first place?",
+      "category": "indirect",
+      "expected_chunk": "sample_story-0002",
+      "bm25_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0001"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0003",
+        "sample_story-0004",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 1,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q13",
+      "question": "Why couldn't Edwin just swap in a new fuse the moment he reached the lamp room?",
+      "category": "indirect",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q14",
+      "question": "What connects a Data Format to the rest of the pipeline once it's been ingested?",
+      "category": "indirect",
+      "expected_chunk": "datax_config-0019",
+      "bm25_ranked": [
+        "datax_config-0019",
+        "datax_config-0002",
+        "datax_config-0004",
+        "datax_config-0007",
+        "datax_config-0003",
+        "datax_config-0020",
+        "datax_config-0013",
+        "datax_config-0022",
+        "datax_config-0006",
+        "datax_config-0017",
+        "datax_config-0021"
+      ],
+      "semantic_ranked": [
+        "datax_config-0002",
+        "datax_config-0013",
+        "datax_config-0004",
+        "datax_config-0022",
+        "datax_config-0019",
+        "datax_config-0005"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0019",
+        "datax_config-0002",
+        "datax_config-0004",
+        "datax_config-0005"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 5,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": false,
+      "semantic_recall@4": false,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q15",
+      "question": "How many primary configuration types does DataX have?",
+      "category": "numerical",
+      "expected_chunk": "datax_config-0002",
+      "bm25_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0015",
+        "datax_config-0003",
+        "datax_config-0005",
+        "datax_config-0020",
+        "datax_config-0009",
+        "datax_config-0008",
+        "datax_config-0006",
+        "datax_config-0007",
+        "sample_story-0004",
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0003",
+        "datax_config-0020",
+        "datax_config-0022",
+        "datax_config-0004"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0015",
+        "datax_config-0022"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q16",
+      "question": "How old was Edwin when the storm happened?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 2,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q17",
+      "question": "How many steps did Edwin climb to reach the lamp room?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0002",
+      "bm25_ranked": [
+        "sample_story-0002",
+        "sample_story-0003",
+        "datax_config-0021",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0002",
+        "sample_story-0003",
+        "datax_config-0021",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q18",
+      "question": "How fast was the wind blowing during the storm?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0002",
+      "bm25_ranked": [
+        "sample_story-0002",
+        "sample_story-0004",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0002",
+        "sample_story-0004",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q19",
+      "question": "What time did Edwin finish replacing the fuse?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0003",
+        "datax_config-0017",
+        "sample_story-0005",
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "datax_config-0017",
+        "sample_story-0005",
+        "sample_story-0004"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q20",
+      "question": "DataX connector lifecycle steps",
+      "category": "partial",
+      "expected_chunk": "datax_config-0007",
+      "bm25_ranked": [
+        "datax_config-0007",
+        "datax_config-0003",
+        "datax_config-0021",
+        "datax_config-0001",
+        "datax_config-0002",
+        "sample_story-0002",
+        "datax_config-0008",
+        "datax_config-0010",
+        "datax_config-0009",
+        "datax_config-0015",
+        "datax_config-0004",
+        "datax_config-0022"
+      ],
+      "semantic_ranked": [
+        "datax_config-0002",
+        "datax_config-0001",
+        "datax_config-0003",
+        "datax_config-0007",
+        "datax_config-0022",
+        "datax_config-0004"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0007",
+        "datax_config-0003",
+        "datax_config-0021",
+        "datax_config-0001"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 4,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": false,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q21",
+      "question": "lighthouse generator failure time",
+      "category": "partial",
+      "expected_chunk": "sample_story-0002",
+      "bm25_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0005",
+        "datax_config-0017"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 1,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q22",
+      "question": "SFTP connector fields",
+      "category": "partial",
+      "expected_chunk": "datax_config-0012",
+      "bm25_ranked": [
+        "datax_config-0012",
+        "datax_config-0017",
+        "datax_config-0014",
+        "datax_config-0005",
+        "datax_config-0008",
+        "datax_config-0010",
+        "datax_config-0009",
+        "datax_config-0015",
+        "datax_config-0004",
+        "datax_config-0003",
+        "datax_config-0007",
+        "datax_config-0022",
+        "datax_config-0002"
+      ],
+      "semantic_ranked": [
+        "datax_config-0012",
+        "datax_config-0005",
+        "datax_config-0004",
+        "datax_config-0009"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0012",
+        "datax_config-0017",
+        "datax_config-0014",
+        "datax_config-0005"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q23",
+      "question": "email connector protocol",
+      "category": "partial",
+      "expected_chunk": "datax_config-0010",
+      "bm25_ranked": [
+        "datax_config-0010",
+        "datax_config-0005",
+        "datax_config-0008",
+        "datax_config-0009",
+        "datax_config-0015",
+        "datax_config-0004",
+        "datax_config-0003",
+        "datax_config-0007",
+        "datax_config-0022",
+        "datax_config-0002"
+      ],
+      "semantic_ranked": [
+        "datax_config-0010",
+        "datax_config-0004",
+        "datax_config-0005",
+        "datax_config-0007",
+        "datax_config-0008",
+        "datax_config-0002"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0010",
+        "datax_config-0005",
+        "datax_config-0008",
+        "datax_config-0009"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q24",
+      "question": "How many vacation days can an employee take?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [],
+      "hybrid_ranked": [
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q25",
+      "question": "What is the CEO's salary?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [],
+      "semantic_ranked": [],
+      "hybrid_ranked": [],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q26",
+      "question": "Which programming language was DataX written in?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "datax_config-0003",
+        "datax_config-0001",
+        "datax_config-0002"
+      ],
+      "semantic_ranked": [
+        "datax_config-0001",
+        "datax_config-0002",
+        "datax_config-0003"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0003",
+        "datax_config-0001",
+        "datax_config-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q27",
+      "question": "What is the name of Sarah Doyle's fishing boat?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "datax_config-0020",
+        "datax_config-0015",
+        "sample_story-0001"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "datax_config-0020",
+        "datax_config-0015"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q28",
+      "question": "What was the serial number of the spare fuse box?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q29",
+      "question": "Who is Edwin Marsh?",
+      "category": "direct",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q30",
+      "question": "Where does Edwin live?",
+      "category": "direct",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q31",
+      "question": "What is Edwin's occupation?",
+      "category": "direct",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 2,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q32",
+      "question": "What is the name of Edwin's cat?",
+      "category": "direct",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "datax_config-0020",
+        "datax_config-0015",
+        "sample_story-0004",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "datax_config-0020",
+        "datax_config-0015"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q33",
+      "question": "What does the lighthouse keeper do?",
+      "category": "direct",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q34",
+      "question": "Where does the cat sleep?",
+      "category": "direct",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q35",
+      "question": "What job does Edwin have?",
+      "category": "rephrased",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0003",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "rank": {
+        "bm25": 4,
+        "semantic": 3,
+        "hybrid": 4
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": false,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": false,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q36",
+      "question": "Who takes care of the lighthouse?",
+      "category": "rephrased",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 3,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q37",
+      "question": "Where does Shadow usually rest?",
+      "category": "rephrased",
+      "expected_chunk": null,
+      "bm25_ranked": [],
+      "semantic_ranked": [],
+      "hybrid_ranked": [],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q38",
+      "question": "What is the feline's name?",
+      "category": "rephrased",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "datax_config-0020",
+        "datax_config-0015",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [],
+      "hybrid_ranked": [
+        "datax_config-0020",
+        "datax_config-0015",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "rank": {
+        "bm25": 3,
+        "semantic": null,
+        "hybrid": 3
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": false,
+      "semantic_recall@4": false,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q39",
+      "question": "What is Edwin responsible for?",
+      "category": "rephrased",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": "Edwin responsible for: Edwin knew that the lighthouse lamp had to stay lit no matter what, because three fishing boats were still out at sea.",
+      "correctly_abstained": false
+    },
+    {
+      "id": "q40",
+      "question": "What is the cat's designation?",
+      "category": "synonym",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q41",
+      "question": "What is Edwin's profession?",
+      "category": "synonym",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 3,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q42",
+      "question": "Where does Shadow reside?",
+      "category": "synonym",
+      "expected_chunk": null,
+      "bm25_ranked": [],
+      "semantic_ranked": [],
+      "hybrid_ranked": [],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q43",
+      "question": "What does Edwin maintain?",
+      "category": "synonym",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": "Panicked, he remembered that he kept a spare fuse box in the storage shed behind the cottage, about 200 meters away.",
+      "correctly_abstained": false
+    },
+    {
+      "id": "q44",
+      "question": "What animal accompanies Edwin?",
+      "category": "synonym",
+      "expected_chunk": "sample_story-0005",
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q45",
+      "question": "What is the lighthouse keeper's role?",
+      "category": "synonym",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": "Lighthouse keeper's role: Assistant Lighthouse Keeper of Bramblewick",
+      "correctly_abstained": false
+    },
+    {
+      "id": "q46",
+      "question": "Who would you expect to be responsible for maintaining the lighthouse?",
+      "category": "indirect",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": "Edwin knew that the lighthouse lamp had to stay lit no matter what, because three fishing boats were still out at sea.",
+      "correctly_abstained": false
+    },
+    {
+      "id": "q47",
+      "question": "If someone needed help at the lighthouse, whom would they find there?",
+      "category": "indirect",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": "He found the spare fuse box, labeled \"Emergency Use Only\" in faded red paint, and ran back to the lamp room.",
+      "correctly_abstained": false
+    },
+    {
+      "id": "q48",
+      "question": "Which animal keeps Edwin company?",
+      "category": "indirect",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 2,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q49",
+      "question": "What person is associated with the lighthouse?",
+      "category": "indirect",
+      "expected_chunk": "sample_story-0002",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": 3,
+        "semantic": 3,
+        "hybrid": 3
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q50",
+      "question": "Where would you find Shadow when it is resting?",
+      "category": "indirect",
+      "expected_chunk": null,
+      "bm25_ranked": [],
+      "semantic_ranked": [],
+      "hybrid_ranked": [],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q51",
+      "question": "How many steps did Edwin walk?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0002",
+      "bm25_ranked": [
+        "datax_config-0021",
+        "sample_story-0002",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0021",
+        "sample_story-0002",
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "rank": {
+        "bm25": 2,
+        "semantic": 1,
+        "hybrid": 2
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q52",
+      "question": "How many times did Edwin visit the shed?",
+      "category": "numerical",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "datax_config-0017",
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0001",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "datax_config-0017",
+        "sample_story-0004"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": "three minutes",
+      "correctly_abstained": false
+    },
+    {
+      "id": "q53",
+      "question": "How many cats did Edwin own?",
+      "category": "numerical",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q54",
+      "question": "How many minutes did it take Edwin to reach the shed?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q55",
+      "question": "What was the numerical distance Edwin traveled?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 3,
+        "semantic": 2,
+        "hybrid": 3
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q56",
+      "question": "How old was Edwin?",
+      "category": "numerical",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": 1,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q57",
+      "question": "What year did Edwin become a lighthouse keeper?",
+      "category": "numerical",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002",
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q58",
+      "question": "What was Edwin's phone number?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q59",
+      "question": "What was Edwin's email address?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "datax_config-0010",
+        "datax_config-0005",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0001",
+        "datax_config-0010"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0010",
+        "datax_config-0005",
+        "sample_story-0005",
+        "sample_story-0001"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q60",
+      "question": "What brand of shoes was Edwin wearing?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q61",
+      "question": "What was Shadow's favorite food?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [],
+      "semantic_ranked": [],
+      "hybrid_ranked": [],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q62",
+      "question": "What was Edwin's blood type?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "datax_config-0005",
+        "datax_config-0009",
+        "datax_config-0008",
+        "datax_config-0015",
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "datax_config-0002",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005"
+      ],
+      "hybrid_ranked": [
+        "datax_config-0005",
+        "datax_config-0009",
+        "datax_config-0008",
+        "datax_config-0015"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q63",
+      "question": "What was the lighthouse's electricity bill?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "semantic_ranked": [
+        "sample_story-0002",
+        "sample_story-0004",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0002",
+        "sample_story-0005"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q64",
+      "question": "What was Edwin's favorite color?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q65",
+      "question": "What time did Edwin eat breakfast?",
+      "category": "unanswerable",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0005",
+        "datax_config-0017",
+        "sample_story-0004",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0001",
+        "sample_story-0002"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "datax_config-0017",
+        "sample_story-0004",
+        "sample_story-0001"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q66",
+      "question": "What did Edwin find?",
+      "category": "partial",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0002",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0005",
+        "sample_story-0001",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "rank": {
+        "bm25": 3,
+        "semantic": 1,
+        "hybrid": 3
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q67",
+      "question": "What happened at the shed?",
+      "category": "partial",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q68",
+      "question": "What did he see?",
+      "category": "partial",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0003",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "sample_story-0001",
+        "sample_story-0004"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": null,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": false,
+      "semantic_recall@4": false,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q69",
+      "question": "Who was there?",
+      "category": "partial",
+      "expected_chunk": "sample_story-0001",
+      "bm25_ranked": [
+        "sample_story-0001"
+      ],
+      "semantic_ranked": [],
+      "hybrid_ranked": [
+        "sample_story-0001"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": null,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": false,
+      "semantic_recall@4": false,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q70",
+      "question": "What was labeled?",
+      "category": "partial",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0003"
+      ],
+      "semantic_ranked": [],
+      "hybrid_ranked": [
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": 1,
+        "semantic": null,
+        "hybrid": 1
+      },
+      "bm25_recall@1": true,
+      "bm25_recall@3": true,
+      "bm25_recall@4": true,
+      "semantic_recall@1": false,
+      "semantic_recall@3": false,
+      "semantic_recall@4": false,
+      "hybrid_recall@1": true,
+      "hybrid_recall@3": true,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    },
+    {
+      "id": "q71",
+      "question": "What happened after he reached the shed?",
+      "category": "partial",
+      "expected_chunk": null,
+      "bm25_ranked": [
+        "sample_story-0003",
+        "sample_story-0001",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0003",
+        "sample_story-0001",
+        "sample_story-0002",
+        "sample_story-0004"
+      ],
+      "rank": {
+        "bm25": null,
+        "semantic": null,
+        "hybrid": null
+      },
+      "system_answer": null,
+      "correctly_abstained": true
+    },
+    {
+      "id": "q72",
+      "question": "What did Edwin do next?",
+      "category": "partial",
+      "expected_chunk": "sample_story-0003",
+      "bm25_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0003",
+        "sample_story-0002"
+      ],
+      "semantic_ranked": [
+        "sample_story-0003",
+        "sample_story-0005",
+        "sample_story-0002",
+        "sample_story-0001"
+      ],
+      "hybrid_ranked": [
+        "sample_story-0001",
+        "sample_story-0004",
+        "sample_story-0005",
+        "sample_story-0003"
+      ],
+      "rank": {
+        "bm25": 4,
+        "semantic": 1,
+        "hybrid": 4
+      },
+      "bm25_recall@1": false,
+      "bm25_recall@3": false,
+      "bm25_recall@4": true,
+      "semantic_recall@1": true,
+      "semantic_recall@3": true,
+      "semantic_recall@4": true,
+      "hybrid_recall@1": false,
+      "hybrid_recall@3": false,
+      "hybrid_recall@4": true,
+      "retrieval_failed": false
+    }
+  ]
+}

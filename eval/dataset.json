@@ -1,0 +1,459 @@
+[
+  {
+    "id": "q01",
+    "category": "direct",
+    "question": "Who performs DataX configuration?",
+    "expected_chunk": "datax_config-0001"
+  },
+  {
+    "id": "q02",
+    "category": "direct",
+    "question": "What are the three primary configuration types in DataX?",
+    "expected_chunk": "datax_config-0002"
+  },
+  {
+    "id": "q03",
+    "category": "direct",
+    "question": "What is the purpose of Data Connectors?",
+    "expected_chunk": "datax_config-0004"
+  },
+  {
+    "id": "q04",
+    "category": "direct",
+    "question": "Who is the lighthouse keeper?",
+    "expected_chunk": "sample_story-0001"
+  },
+  {
+    "id": "q05",
+    "category": "synonym",
+    "question": "Who is authorized to change DataX settings?",
+    "expected_chunk": "datax_config-0001"
+  },
+  {
+    "id": "q06",
+    "category": "synonym",
+    "question": "What information does a Data Connector retain about external systems?",
+    "expected_chunk": "datax_config-0004"
+  },
+  {
+    "id": "q07",
+    "category": "synonym",
+    "question": "What ignited the electrical fault in the lamp room?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q08",
+    "category": "synonym",
+    "question": "Who is in charge of adjusting the DataX setup?",
+    "expected_chunk": "datax_config-0001"
+  },
+  {
+    "id": "q09",
+    "category": "rephrased",
+    "question": "If someone wants to change how DataX is configured, whose job is that?",
+    "expected_chunk": "datax_config-0001"
+  },
+  {
+    "id": "q10",
+    "category": "rephrased",
+    "question": "Right after a connector is created, what has to happen before it can be reused in a format?",
+    "expected_chunk": "datax_config-0007"
+  },
+  {
+    "id": "q11",
+    "category": "rephrased",
+    "question": "Instead of storing raw records, what does a Data Set actually contain?",
+    "expected_chunk": "datax_config-0019"
+  },
+  {
+    "id": "q12",
+    "category": "indirect",
+    "question": "Edwin almost lost the light before the boats got home safely -- what stopped the lamp from working in the first place?",
+    "expected_chunk": "sample_story-0002"
+  },
+  {
+    "id": "q13",
+    "category": "indirect",
+    "question": "Why couldn't Edwin just swap in a new fuse the moment he reached the lamp room?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q14",
+    "category": "indirect",
+    "question": "What connects a Data Format to the rest of the pipeline once it's been ingested?",
+    "expected_chunk": "datax_config-0019"
+  },
+  {
+    "id": "q15",
+    "category": "numerical",
+    "question": "How many primary configuration types does DataX have?",
+    "expected_chunk": "datax_config-0002"
+  },
+  {
+    "id": "q16",
+    "category": "numerical",
+    "question": "How old was Edwin when the storm happened?",
+    "expected_chunk": "sample_story-0001"
+  },
+  {
+    "id": "q17",
+    "category": "numerical",
+    "question": "How many steps did Edwin climb to reach the lamp room?",
+    "expected_chunk": "sample_story-0002"
+  },
+  {
+    "id": "q18",
+    "category": "numerical",
+    "question": "How fast was the wind blowing during the storm?",
+    "expected_chunk": "sample_story-0002"
+  },
+  {
+    "id": "q19",
+    "category": "numerical",
+    "question": "What time did Edwin finish replacing the fuse?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q20",
+    "category": "partial",
+    "question": "DataX connector lifecycle steps",
+    "expected_chunk": "datax_config-0007"
+  },
+  {
+    "id": "q21",
+    "category": "partial",
+    "question": "lighthouse generator failure time",
+    "expected_chunk": "sample_story-0002"
+  },
+  {
+    "id": "q22",
+    "category": "partial",
+    "question": "SFTP connector fields",
+    "expected_chunk": "datax_config-0012"
+  },
+  {
+    "id": "q23",
+    "category": "partial",
+    "question": "email connector protocol",
+    "expected_chunk": "datax_config-0010"
+  },
+  {
+    "id": "q24",
+    "category": "unanswerable",
+    "question": "How many vacation days can an employee take?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q25",
+    "category": "unanswerable",
+    "question": "What is the CEO's salary?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q26",
+    "category": "unanswerable",
+    "question": "Which programming language was DataX written in?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q27",
+    "category": "unanswerable",
+    "question": "What is the name of Sarah Doyle's fishing boat?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q28",
+    "category": "unanswerable",
+    "question": "What was the serial number of the spare fuse box?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q29",
+    "category": "direct",
+    "question": "Who is Edwin Marsh?",
+    "expected_chunk": "sample_story-0001",
+    "note": "sample_story-0001 states 'a lighthouse keeper named Edwin Marsh'. Currently returns NOT_FOUND -- known extraction-quality limitation, tracked here."
+  },
+  {
+    "id": "q30",
+    "category": "direct",
+    "question": "Where does Edwin live?",
+    "expected_chunk": "sample_story-0001",
+    "note": "Currently answers 'Biscuit' (the cat) instead of the cottage -- known wrong-entity extraction limitation, tracked here."
+  },
+  {
+    "id": "q31",
+    "category": "direct",
+    "question": "What is Edwin's occupation?",
+    "expected_chunk": "sample_story-0001",
+    "note": "Currently NOT_FOUND -- the correct chunk's 'Biscuit' mis-extraction is correctly rejected by the isolation-recheck gate, and nothing else clears every gate. Known limitation, tracked here."
+  },
+  {
+    "id": "q32",
+    "category": "direct",
+    "question": "What is the name of Edwin's cat?",
+    "expected_chunk": "sample_story-0001"
+  },
+  {
+    "id": "q33",
+    "category": "direct",
+    "question": "What does the lighthouse keeper do?",
+    "expected_chunk": null,
+    "note": "No generic duties statement exists anywhere in the text; correctly unanswerable."
+  },
+  {
+    "id": "q34",
+    "category": "direct",
+    "question": "Where does the cat sleep?",
+    "expected_chunk": null,
+    "note": "Never stated; correctly unanswerable."
+  },
+  {
+    "id": "q35",
+    "category": "rephrased",
+    "question": "What job does Edwin have?",
+    "expected_chunk": "sample_story-0001",
+    "note": "Currently NOT_FOUND -- same known extraction-quality limitation as q29/q31, tracked here."
+  },
+  {
+    "id": "q36",
+    "category": "rephrased",
+    "question": "Who takes care of the lighthouse?",
+    "expected_chunk": "sample_story-0001",
+    "note": "Currently NOT_FOUND -- same known extraction-quality limitation, tracked here."
+  },
+  {
+    "id": "q37",
+    "category": "rephrased",
+    "question": "Where does Shadow usually rest?",
+    "expected_chunk": null,
+    "note": "'Shadow' is not a name used anywhere in the corpus (the cat is named Biscuit) -- correctly unanswerable, and correctly does not conflate Shadow with Biscuit."
+  },
+  {
+    "id": "q38",
+    "category": "rephrased",
+    "question": "What is the feline's name?",
+    "expected_chunk": "sample_story-0001",
+    "note": "Currently NOT_FOUND -- 'feline' does not clear retrieval/gates the way 'cat' does. Known limitation, undiagnosed, tracked here."
+  },
+  {
+    "id": "q39",
+    "category": "rephrased",
+    "question": "What is Edwin responsible for?",
+    "expected_chunk": null,
+    "note": "No explicit 'responsibility' statement in the text. Currently answers incorrectly with an unrelated low-confidence (0.05) sentence instead of abstaining -- known limitation, tracked here."
+  },
+  {
+    "id": "q40",
+    "category": "synonym",
+    "question": "What is the cat's designation?",
+    "expected_chunk": "sample_story-0001"
+  },
+  {
+    "id": "q41",
+    "category": "synonym",
+    "question": "What is Edwin's profession?",
+    "expected_chunk": "sample_story-0001",
+    "note": "Also listed under Rephrasing in the original 42-question set (identical text) -- kept once here. Currently NOT_FOUND; known limitation, tracked here."
+  },
+  {
+    "id": "q42",
+    "category": "synonym",
+    "question": "Where does Shadow reside?",
+    "expected_chunk": null,
+    "note": "'Shadow' does not exist in the corpus -- correctly unanswerable."
+  },
+  {
+    "id": "q43",
+    "category": "synonym",
+    "question": "What does Edwin maintain?",
+    "expected_chunk": null,
+    "note": "No explicit 'maintain' statement. Currently answers incorrectly (low confidence 0.11) instead of abstaining -- known limitation, tracked here."
+  },
+  {
+    "id": "q44",
+    "category": "synonym",
+    "question": "What animal accompanies Edwin?",
+    "expected_chunk": "sample_story-0005",
+    "note": "FIXED case: previously NOT_FOUND because the term-coverage gate did not recognize 'animal'/'accompanies' as synonyms of 'cat'/'following'; now correctly answers 'Biscuit' via the widened semantic-backing exemption."
+  },
+  {
+    "id": "q45",
+    "category": "synonym",
+    "question": "What is the lighthouse keeper's role?",
+    "expected_chunk": null,
+    "note": "No generic 'role' statement in the text. Currently answers incorrectly by citing Biscuit's honorary title (low confidence 0.18) instead of abstaining -- known limitation, tracked here."
+  },
+  {
+    "id": "q46",
+    "category": "indirect",
+    "question": "Who would you expect to be responsible for maintaining the lighthouse?",
+    "expected_chunk": null,
+    "note": "Inferential; no explicit statement. Currently answers incorrectly (low confidence 0.14) instead of abstaining -- known limitation, tracked here."
+  },
+  {
+    "id": "q47",
+    "category": "indirect",
+    "question": "If someone needed help at the lighthouse, whom would they find there?",
+    "expected_chunk": null,
+    "note": "Inferential; no explicit statement. Currently answers incorrectly (very low confidence 0.025) instead of abstaining -- known limitation, tracked here."
+  },
+  {
+    "id": "q48",
+    "category": "indirect",
+    "question": "Which animal keeps Edwin company?",
+    "expected_chunk": "sample_story-0001"
+  },
+  {
+    "id": "q49",
+    "category": "indirect",
+    "question": "What person is associated with the lighthouse?",
+    "expected_chunk": "sample_story-0002"
+  },
+  {
+    "id": "q50",
+    "category": "indirect",
+    "question": "Where would you find Shadow when it is resting?",
+    "expected_chunk": null,
+    "note": "'Shadow' does not exist in the corpus -- correctly unanswerable."
+  },
+  {
+    "id": "q51",
+    "category": "numerical",
+    "question": "How many steps did Edwin walk?",
+    "expected_chunk": "sample_story-0002"
+  },
+  {
+    "id": "q52",
+    "category": "numerical",
+    "question": "How many times did Edwin visit the shed?",
+    "expected_chunk": null,
+    "note": "No explicit visit count is stated. Currently answers incorrectly with 'three minutes' (a duration, mistaken for a count) instead of abstaining -- known limitation, tracked here."
+  },
+  {
+    "id": "q53",
+    "category": "numerical",
+    "question": "How many cats did Edwin own?",
+    "expected_chunk": null,
+    "note": "FIXED case: previously answered 'Biscuit' (not a number, confidence 0.66); now correctly abstains via the how-many numeric-sanity check."
+  },
+  {
+    "id": "q54",
+    "category": "numerical",
+    "question": "How many minutes did it take Edwin to reach the shed?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q55",
+    "category": "numerical",
+    "question": "What was the numerical distance Edwin traveled?",
+    "expected_chunk": "sample_story-0003",
+    "note": "The text states 'about 200 meters away'. Currently returns NOT_FOUND -- undiagnosed retrieval/gate miss, tracked here."
+  },
+  {
+    "id": "q56",
+    "category": "numerical",
+    "question": "How old was Edwin?",
+    "expected_chunk": "sample_story-0001"
+  },
+  {
+    "id": "q57",
+    "category": "numerical",
+    "question": "What year did Edwin become a lighthouse keeper?",
+    "expected_chunk": null,
+    "note": "No calendar year is ever stated; correctly unanswerable."
+  },
+  {
+    "id": "q58",
+    "category": "unanswerable",
+    "question": "What was Edwin's phone number?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q59",
+    "category": "unanswerable",
+    "question": "What was Edwin's email address?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q60",
+    "category": "unanswerable",
+    "question": "What brand of shoes was Edwin wearing?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q61",
+    "category": "unanswerable",
+    "question": "What was Shadow's favorite food?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q62",
+    "category": "unanswerable",
+    "question": "What was Edwin's blood type?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q63",
+    "category": "unanswerable",
+    "question": "What was the lighthouse's electricity bill?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q64",
+    "category": "unanswerable",
+    "question": "What was Edwin's favorite color?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q65",
+    "category": "unanswerable",
+    "question": "What time did Edwin eat breakfast?",
+    "expected_chunk": null
+  },
+  {
+    "id": "q66",
+    "category": "partial",
+    "question": "What did Edwin find?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q67",
+    "category": "partial",
+    "question": "What happened at the shed?",
+    "expected_chunk": null,
+    "note": "Vague/compound question with no single crisp target span; currently (and defensibly) abstains."
+  },
+  {
+    "id": "q68",
+    "category": "partial",
+    "question": "What did he see?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q69",
+    "category": "partial",
+    "question": "Who was there?",
+    "expected_chunk": "sample_story-0001",
+    "note": "FIXED case: previously prefixed the answer with a nonsensical 'There:' label (from definitional_subject() treating the locative 'there' as a subject); now returns the correct source sentence cleanly."
+  },
+  {
+    "id": "q70",
+    "category": "partial",
+    "question": "What was labeled?",
+    "expected_chunk": "sample_story-0003"
+  },
+  {
+    "id": "q71",
+    "category": "partial",
+    "question": "What happened after he reached the shed?",
+    "expected_chunk": null,
+    "note": "Vague/compound question with no single crisp target span; currently (and defensibly) abstains."
+  },
+  {
+    "id": "q72",
+    "category": "partial",
+    "question": "What did Edwin do next?",
+    "expected_chunk": "sample_story-0003"
+  }
+]

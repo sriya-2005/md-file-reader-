@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap');
+:root { --ink:#17211d; --muted:#718078; --paper:#f5f4ed; --panel:#fffef9; --line:#d9ded5; --accent:#e45f3f; --mint:#d9f0df; --yellow:#f4d86a; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:radial-gradient(circle at 8% 12%, #e6f1e0 0 15%, transparent 38%), radial-gradient(circle at 94% 74%, #f5dfbf 0 11%, transparent 34%), var(--paper); font-family:Manrope, sans-serif; }
+.shell { max-width:1220px; margin:auto; padding:38px 28px 70px; }
+.masthead { display:flex; justify-content:space-between; align-items:flex-start; gap:24px; margin-bottom:44px; }
+.eyebrow,.section-label { font:500 11px 'DM Mono', monospace; letter-spacing:1px; text-transform:uppercase; color:var(--muted); }
+h1 { font-size:clamp(38px, 6vw, 74px); line-height:.96; letter-spacing:-3px; margin:12px 0 14px; max-width:650px; }
+h2 { margin:7px 0 0; font-size:21px; letter-spacing:-.7px; }
+.lede { color:var(--muted); margin:0; font-size:16px; }
+.model-chip { background:var(--mint); border:1px solid #b8d9c2; padding:11px 14px; font:500 11px 'DM Mono',monospace; white-space:nowrap; }
+.status-dot { display:inline-block; width:8px; height:8px; background:#398253; border-radius:50%; margin-right:6px; }
+.ask-panel { background:var(--ink); padding:28px; color:#fff; box-shadow:9px 9px 0 var(--yellow); margin-bottom:52px; }
+.ask-panel .section-label { color:#b8c9bf; }
+#ask-form { display:flex; margin-top:17px; gap:10px; }
+#question { flex:1; min-width:0; border:0; background:#26352e; color:white; padding:17px 18px; font:16px Manrope; outline:2px solid transparent; }
+#question:focus { outline-color:var(--yellow); }
+button { border:0; background:var(--accent); color:white; padding:0 22px; font:700 14px Manrope; cursor:pointer; }
+button:hover { background:#f07855; }
+button span { font-size:20px; margin-left:7px; }
+.answer { margin-top:22px; padding-top:19px; border-top:1px solid #425148; font-size:18px; line-height:1.5; }
+.answer.empty { color:#9aaba1; font-size:14px; }
+.answer small { display:block; color:#b8c9bf; font:11px 'DM Mono',monospace; margin-top:10px; }
+.workspace { display:grid; grid-template-columns:310px 1fr; gap:42px; }
+.panel-heading { display:flex; justify-content:space-between; align-items:flex-start; border-bottom:1px solid var(--line); padding-bottom:17px; }
+.count { background:var(--yellow); padding:5px 8px; font:500 11px 'DM Mono',monospace; }
+.upload-zone { display:flex; flex-direction:column; gap:6px; border:1.5px dashed #aab8ac; padding:20px; margin:18px 0; cursor:pointer; background:rgba(255,254,249,.58); }
+.upload-zone:hover { border-color:var(--accent); background:#fffef9; }
+.upload-zone strong { color:var(--accent); }
+.upload-zone span,.hint { color:var(--muted); font-size:12px; }
+.file-list { display:flex; flex-direction:column; gap:7px; }
+.file-item { display:flex; align-items:center; gap:10px; padding:11px 12px; background:var(--panel); border-left:3px solid var(--accent); font-size:13px; }
+.file-item strong { flex:1; min-width:0; overflow-wrap:anywhere; }
+.file-item span { color:var(--muted); font:11px 'DM Mono',monospace; }
+.delete-file { background:none; border:0; color:var(--muted); font-size:16px; line-height:1; padding:0 2px; cursor:pointer; }
+.delete-file:hover { color:var(--accent); background:none; }
+.hint { margin:16px 0 20px; }
+code { font-family:'DM Mono',monospace; color:var(--ink); }
+.chunks { display:flex; flex-direction:column; gap:13px; }
+.chunk { background:var(--panel); border:1px solid var(--line); padding:17px; }
+.chunk.disabled { opacity:.5; }
+.chunk-top { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px; }
+.chunk-id { font:500 11px 'DM Mono',monospace; color:var(--accent); }
+.chunk-source { color:var(--muted); font-size:12px; }
+.chunk input,.chunk textarea { width:100%; border:1px solid transparent; background:transparent; color:var(--ink); font:13px Manrope; padding:7px; resize:vertical; }
+.chunk input { font-weight:700; font-size:14px; }
+.chunk input:focus,.chunk textarea:focus { outline:1px solid var(--line); background:#fff; }
+.chunk-actions { display:flex; justify-content:space-between; align-items:center; margin-top:10px; }
+.save { padding:7px 11px; font-size:11px; }
+.toggle { color:var(--muted); font:11px 'DM Mono',monospace; }
+@media (max-width:760px) { .shell{padding:25px 17px 50px}.masthead{display:block;margin-bottom:35px}.model-chip{display:inline-block;margin-top:22px}.workspace{grid-template-columns:1fr;gap:38px}#ask-form{display:block}#question{width:100%;margin-bottom:10px;padding:16px}button{height:47px;width:100%}.ask-panel{padding:21px;box-shadow:6px 6px 0 var(--yellow)} }
