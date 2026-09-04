@@ -71,7 +71,13 @@ document.querySelector('#ask-form').addEventListener('submit', async event => {
   const response = await fetch('/api/ask', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({question}) });
   const data = await response.json();
   if (data.answer) {
-    answerBox.innerHTML = `<p>${escapeHtml(data.answer)}</p><small>${escapeHtml(data.source_file)} · ${escapeHtml(data.heading)} · ${escapeHtml(data.chunk_id)} · confidence ${data.confidence}</small>`;
+    const corrected = data.corrected_question
+      ? `<p class="corrected-note">Understood as: "${escapeHtml(data.corrected_question)}"</p>` : '';
+    const heading = data.heading
+      ? `<p class="answer-heading">${escapeHtml(data.heading.replace(/^#+\s*/, ''))}</p>` : '';
+    const literal = (data.answer_literal && data.answer_literal !== data.answer)
+      ? `<blockquote class="source-excerpt">${escapeHtml(data.answer_literal)}</blockquote>` : '';
+    answerBox.innerHTML = `${corrected}${heading}<p>${escapeHtml(data.answer)}</p>${literal}<small>${escapeHtml(data.source_file)} · ${escapeHtml(data.chunk_id)} · confidence ${data.confidence}</small>`;
   } else {
     answerBox.className = 'answer empty';
     answerBox.textContent = data.message || data.error;

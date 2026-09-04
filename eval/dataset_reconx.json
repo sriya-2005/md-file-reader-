@@ -1,0 +1,225 @@
+[
+  {
+    "id": "r01",
+    "category": "direct",
+    "question": "What is reconciliation?",
+    "expected_chunk": "reconX_1-0001",
+    "expected_answer": "comparing two or more sets of data to ensure they match",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r02",
+    "category": "numerical",
+    "question": "What is the transaction ID in the reconciliation scenario?",
+    "expected_chunk": "reconX_1-0002",
+    "expected_answer": "TXN_99",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r03",
+    "category": "numerical",
+    "question": "What is the variance amount when Source B shows 4,800 instead of 5,000?",
+    "expected_chunk": "reconX_1-0002",
+    "expected_answer": "₹200",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r04",
+    "category": "direct",
+    "question": "What is a discrepancy that needs investigation called?",
+    "expected_chunk": "reconX_1-0002",
+    "expected_answer": "an exception or a break",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r05",
+    "category": "numerical",
+    "question": "By what percentage do organizations that reconcile consistently see error rates drop?",
+    "expected_chunk": "reconX_1-0003",
+    "expected_answer": "95%",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r06",
+    "category": "numerical",
+    "question": "By what factor does reconciliation increase decision speed?",
+    "expected_chunk": "reconX_1-0003",
+    "expected_answer": "3 times",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r07",
+    "category": "direct",
+    "question": "What is ReconX?",
+    "expected_chunk": "reconX_1-0004",
+    "expected_answer": "SAYA's intelligent reconciliation engine that automates the comparison and matching of data from multiple sources",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r08",
+    "category": "synonym",
+    "question": "Who created ReconX?",
+    "expected_chunk": "reconX_1-0004",
+    "expected_answer": "SAYA",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r09",
+    "category": "numerical",
+    "question": "How long does manual reconciliation take per 100 records?",
+    "expected_chunk": "reconX_1-0005",
+    "expected_answer": "15 to 20 minutes",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r10",
+    "category": "numerical",
+    "question": "How many records can ReconX process in under 30 seconds?",
+    "expected_chunk": "reconX_1-0005",
+    "expected_answer": "over 10,000",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r11",
+    "category": "direct",
+    "question": "What does ReconX's Automated Matching capability do?",
+    "expected_chunk": "reconX_1-0006",
+    "expected_answer": "compares thousands of records in seconds using configurable rules",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r12",
+    "category": "indirect",
+    "question": "Which ReconX feature routes unmatched items to ResolveX for investigation?",
+    "expected_chunk": "reconX_1-0006",
+    "expected_answer": "Exception Management",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r13",
+    "category": "boundary",
+    "question": "What does ReconX maintain for compliance purposes?",
+    "expected_chunk": "reconX_1-0006",
+    "expected_answer": "Audit Trail",
+    "answer_mode": "value",
+    "note": "Gold fact is the last sentence of a long multi-fact paragraph -- tests whether extraction gets distracted by earlier facts in the same block (AI-Powered Suggestions, Multiple Match Types, N-Way Reconciliation, Rule Optimization all precede it)."
+  },
+  {
+    "id": "r14",
+    "category": "distractor",
+    "question": "Which component computes optimal tolerance values by analyzing manual matching patterns with outlier removal?",
+    "expected_chunk": "reconX_1-0008",
+    "expected_answer": "Autonomous Tolerance Calibrator",
+    "answer_mode": "value",
+    "note": "The adjacent bullet (Recon Optimizer) also 'analyzes data patterns' -- near-duplicate phrasing is a deliberate distractor for entity confusion."
+  },
+  {
+    "id": "r15",
+    "category": "direct",
+    "question": "Which algorithm is best for datasets over 10,000 records?",
+    "expected_chunk": "reconX_1-0008",
+    "expected_answer": "PARTIAL_FETCH",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r16",
+    "category": "direct",
+    "question": "What does the IN_MEMORY algorithm load?",
+    "expected_chunk": "reconX_1-0008",
+    "expected_answer": "all records",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r17",
+    "category": "numerical",
+    "question": "What percentage of records are typically Matched Records in the data flow?",
+    "expected_chunk": "reconX_1-0009",
+    "expected_answer": "90 to 95%",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r18",
+    "category": "direct",
+    "question": "What roles does PlatformX integration provide role-based access control for?",
+    "expected_chunk": "reconX_1-0010",
+    "expected_answer": "Operations User and Admin",
+    "answer_mode": "value"
+  },
+  {
+    "id": "r19",
+    "category": "rephrased",
+    "question": "How does ReconX scale to handle load?",
+    "expected_chunk": "reconX_1-0011",
+    "expected_answer": "thread-pool-based parallel processing with grid partitioning",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r20",
+    "category": "direct",
+    "question": "What must be created linking the relevant Data Sets before using ReconX?",
+    "expected_chunk": "reconX_1-0012",
+    "expected_answer": "At least one Ops Process",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r21",
+    "category": "list",
+    "question": "What are the five steps to get started with ReconX?",
+    "expected_chunk": "reconX_1-0013",
+    "expected_answer": null,
+    "answer_mode": "list",
+    "note": "Enumeration question -- correctness here is 'did it return the full list' not a single span; excluded from EM/F1, checked for non-null answer only."
+  },
+  {
+    "id": "r22",
+    "category": "direct",
+    "question": "What should Operations Managers focus on?",
+    "expected_chunk": "reconX_1-0014",
+    "expected_answer": "Monitoring, Reports, and Team Performance",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "r23",
+    "category": "rephrased",
+    "question": "What should a brand-new employee read first?",
+    "expected_chunk": "reconX_1-0014",
+    "expected_answer": "the manual sequentially starting from the Introduction",
+    "answer_mode": "prose"
+  },
+  {
+    "id": "u01",
+    "category": "unanswerable",
+    "question": "Who is the CEO of SAYA?",
+    "expected_chunk": null,
+    "expected_answer": null
+  },
+  {
+    "id": "u02",
+    "category": "unanswerable",
+    "question": "How much does ReconX cost per month?",
+    "expected_chunk": null,
+    "expected_answer": null
+  },
+  {
+    "id": "u03",
+    "category": "unanswerable",
+    "question": "What programming language is ReconX written in?",
+    "expected_chunk": null,
+    "expected_answer": null
+  },
+  {
+    "id": "u04",
+    "category": "unanswerable",
+    "question": "What is the Autonomous Tolerance Calibrator's own error rate?",
+    "expected_chunk": null,
+    "expected_answer": null,
+    "note": "ATC is real and described, but no error-rate figure for ATC itself is ever stated -- the paragraph is full of OTHER percentages (95%, 70%, 3x, 60%) nearby in the doc, a realistic false-positive trap."
+  },
+  {
+    "id": "u05",
+    "category": "unanswerable",
+    "question": "What year was ReconX first released?",
+    "expected_chunk": null,
+    "expected_answer": null
+  }
+]

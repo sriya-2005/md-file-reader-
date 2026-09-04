@@ -9,7 +9,7 @@ from datasets import load_dataset
 from transformers import (AutoTokenizer, AutoModelForQuestionAnswering,
                           TrainingArguments, Trainer, default_data_collator)
 
-MODEL_NAME = "deepset/roberta-base-squad2"
+MODEL_NAME = "deepset/deberta-v3-large-squad2"
 MAX_LENGTH = 384
 DOC_STRIDE = 128
 

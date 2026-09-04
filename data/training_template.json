@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Who performs DataX configuration?",
+    "context": "# DataX Configurations\n\n## Overview\n\nDataX configuration is typically performed by a **Client Admin**.",
+    "answers": {
+      "text": [
+        "Client Admin"
+      ],
+      "answer_start": [
+        87
+      ]
+    }
+  },
+  {
+    "question": "What color is the DataX logo?",
+    "context": "### Available Configurations\n\nDataX has three primary configuration types:\n\n-   **Data Connectors** -- connection/authentication to external\n    systems\\\n-   **Data Formats** -- parsing/mapping/validation rules\\\n-   **Data Sets** -- logical container linking formats",
+    "answers": {
+      "text": [],
+      "answer_start": []
+    }
+  }
+]
